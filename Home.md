@@ -16,11 +16,15 @@ Currently, it supports pgRouting 1.x non wrapper functions only.
 </table>
 
 # TODO
+## For pull request
+* Add understandable comments.
+* Refactor code.
+* Create HTML manual.
+
+## For future
 * Add "Settings" Dialog which can edit following properties.
  * Search radius for picking node/edge.
  * Graphic items style(color, width .etc).
  * :
 * Result table view. ("|vertex_id|edge_id|cost|", .etc)
 * Time logging for comparing algorithms. (QGis >= 1.8.0)
-* Add understandable comments.
-* Create HTML manual.
