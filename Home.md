@@ -22,3 +22,5 @@ Currently, it supports pgRouting 1.x non wrapper functions only.
  * :
 * Result table view. ("|vertex_id|edge_id|cost|", .etc)
 * Time logging for comparing algorithms. (QGis >= 1.8.0)
+* Add understandable comments.
+* Create HTML manual.
