@@ -11,15 +11,13 @@ Currently, it supports pgRouting 1.x non wrapper functions only.
 <tr><td rowspan="2">(lib)routing_dd.*</td><td>driving_distance</td><td>yes</td><td>no</td></tr>
 <tr><td>alphashape</td><td>yes</td><td>no</td></tr>
 <tr><td>(lib)routing_tsp.*</td><td>tsp</td><td>yes</td><td>no</td></tr>
-<tr><td rowspan="2">(lib)routing_trsp.*</td><td>turn_restricted_shortest_path(vertex)</td><td>yes</td><td>yes</td></tr>
-<tr><td>turn_restricted_shortest_path(edge)</td><td>incomplete</td><td>yes</td>
 </table>
 
 # TODO
 ## For pull request
-* Add understandable comments.
-* Refactor code.
-* Create HTML manual.
+* ~~Add understandable comments.~~
+* ~~Refactor code.~~
+* ~~Create HTML manual.~~
 
 ## For future
 * Add "Settings" Dialog which can edit following properties.
@@ -28,3 +26,6 @@ Currently, it supports pgRouting 1.x non wrapper functions only.
  * :
 * Result table view. ("|vertex_id|edge_id|cost|", .etc)
 * Time logging for comparing algorithms. (QGis >= 1.8.0)
+* Add understandable comments.
+* Refactor code.
+* Create HTML manual.
