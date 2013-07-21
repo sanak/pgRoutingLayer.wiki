@@ -3,6 +3,8 @@ PgRouting Layer is a plugin for QGIS that serves as a GUI for [pgRouting](http:/
 Currently, it supports pgRouting 1.x non wrapper functions only.
 
 # Supported functions
+
+## pgRouting-1.x
 <table>
 <tr><th>module</th><th>function</th><th>runnable</th><th>exportable</th>
 <tr><td rowspan="3">(lib)routing.*</td><td>shortest_path</td><td>yes</td><td>yes</td></tr>
@@ -11,6 +13,26 @@ Currently, it supports pgRouting 1.x non wrapper functions only.
 <tr><td rowspan="2">(lib)routing_dd.*</td><td>driving_distance</td><td>yes</td><td>no</td></tr>
 <tr><td>alphashape</td><td>yes</td><td>no</td></tr>
 <tr><td>(lib)routing_tsp.*</td><td>tsp</td><td>yes</td><td>no</td></tr>
+</table>
+
+## pgRouting-2.x
+<table>
+<tr><th>module</th><th>function</th><th>runnable</th><th>exportable</th>
+<tr><td rowspan="8">(lib)routing.*</td><td>pgr_dijkstra</td><td>yes</td><td>yes</td></tr>
+<tr><td>pgr_astar</td><td>yes</td><td>yes</td></tr>
+<tr><td>pgr_trsp(Node)</td><td>yes</td><td>yes</td></tr>
+<tr><td>pgr_trsp(Edge)</td><td>yes</td><td>yes</td></tr>
+<tr><td>pgr_apspJohnson</td><td>no</td><td>-</td></tr>
+<tr><td>pgr_apspWarshall</td><td>no</td><td>-</td></tr>
+<tr><td>pgr_kDijkstra(Cost)</td><td>yes</td><td>no</td></tr>
+<tr><td>pgr_kDijkstra(Path)</td><td>yes(comming soon)</td><td>yes(comming soon)</td></tr>
+<tr><td rowspan="2">(lib)routing_dd.*</td><td>pgr_drivingDistance</td><td>yes</td><td>no</td></tr>
+<tr><td>pgr_alphashape</td><td>yes</td><td>no</td></tr>
+<tr><td rowspan="2">(lib)routing_tsp.*</td><td>pgr_tsp(Euclidean distances)</td><td>yes</td><td>no</td></tr>
+<tr><td>pgr_tsp(Distance matrix)</td><td>no</td><td>-</td></tr></tr>
+<tr><td rowspan="2">(lib)routing_bd.*</td><td>pgr_bdDijkstra</td><td>yes</td><td>yes</td></tr>
+<tr><td>pgr_bdAstar</td><td>yes</td><td>yes</td></tr></tr>
+<tr><td>(lib)routing_ksp.*</td><td>pgr_ksp</td><td>yes(comming soon)</td><td>yes(comming soon)</td></tr>
 </table>
 
 # TODO
