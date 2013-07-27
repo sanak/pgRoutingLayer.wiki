@@ -25,14 +25,14 @@ Currently, it supports pgRouting 1.x non wrapper functions only.
 <tr><td>pgr_apspJohnson</td><td>no</td><td>-</td></tr>
 <tr><td>pgr_apspWarshall</td><td>no</td><td>-</td></tr>
 <tr><td>pgr_kDijkstra(Cost)</td><td>yes</td><td>no</td></tr>
-<tr><td>pgr_kDijkstra(Path)</td><td>yes(comming soon)</td><td>yes(comming soon)</td></tr>
+<tr><td>pgr_kDijkstra(Path)</td><td>yes</td><td>yes</td></tr>
 <tr><td rowspan="2">(lib)routing_dd.*</td><td>pgr_drivingDistance</td><td>yes</td><td>no</td></tr>
 <tr><td>pgr_alphashape</td><td>yes</td><td>no</td></tr>
 <tr><td rowspan="2">(lib)routing_tsp.*</td><td>pgr_tsp(Euclidean distances)</td><td>yes</td><td>no</td></tr>
 <tr><td>pgr_tsp(Distance matrix)</td><td>no</td><td>-</td></tr></tr>
 <tr><td rowspan="2">(lib)routing_bd.*</td><td>pgr_bdDijkstra</td><td>yes</td><td>yes</td></tr>
 <tr><td>pgr_bdAstar</td><td>yes</td><td>yes</td></tr></tr>
-<tr><td>(lib)routing_ksp.*</td><td>pgr_ksp</td><td>yes(comming soon)</td><td>yes(comming soon)</td></tr>
+<tr><td>(lib)routing_ksp.*</td><td>pgr_ksp</td><td>yes</td><td>yes</td></tr>
 </table>
 
 # TODO
